@@ -1,13 +1,5 @@
 name: build
-on:
-  push:
-    paths-ignore:
-      - '**.md'
-      - '**.txt'
-      - '**.png'
-      - 'setup.py'
-    branches:
-      - master
+on: workflow_dispatch
 jobs:
   build1:
     strategy:
